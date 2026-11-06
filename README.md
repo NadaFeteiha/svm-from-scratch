@@ -5,9 +5,6 @@ DS623 – Mathematics & Statistics for Data Science, City University.
 ## Project idea
 Implement a Support Vector Machine from scratch using only NumPy: first a linear (soft-margin) SVM, then a kernel SVM with the RBF kernel. Compare results and visualize decision boundaries.
 
-## Team
-- Nada Feteiha
-- _add team members_
 
 ## Structure
 ```
